@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Laila Seif | Visual Portfolio</title>
+    <meta name="description" content="Laila Seif portfolio homepage.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/homepage.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="mobile-header" data-gsap-item="header">
+        <a class="mobile-brand" href="#home" aria-label="Go to home">
+            <img src="./imgs/logo-wordmark.svg" alt="Laila Seif logo wordmark">
+        </a>
+        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu">
+            <img src="./imgs/ham-menu-icon.svg" alt="" aria-hidden="true">
+        </button>
+    </header>
+
+    <aside class="sidebar" data-gsap-item="sidebar">
+        <a class="brand-block" href="#home" aria-label="Go to home">
+            <img class="brand-block__icon" src="./imgs/bird-icons/outlined-main-bird-green.svg" alt="">
+            <img class="brand-block__wordmark" src="./imgs/logo-wordmark.svg" alt="Laila Seif visual portfolio">
+        </a>
+
+        <nav class="sidebar-nav" aria-label="Primary navigation">
+            <a class="nav-link is-active" href="#home" data-nav-target="home">
+                <span class="nav-link__label">Home</span>
+                <span class="nav-link__index">01</span>
+            </a>
+            <a class="nav-link" href="#about" data-nav-target="about">
+                <span class="nav-link__label">About</span>
+                <span class="nav-link__index">02</span>
+            </a>
+            <a class="nav-link" href="#work" data-nav-target="work">
+                <span class="nav-link__label">Work</span>
+                <span class="nav-link__index">03</span>
+            </a>
+            <a class="nav-link" href="#process" data-nav-target="process">
+                <span class="nav-link__label">Process</span>
+                <span class="nav-link__index">04</span>
+            </a>
+            <a class="nav-link" href="#contact" data-nav-target="contact">
+                <span class="nav-link__label">Contact</span>
+                <span class="nav-link__index">05</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-utilities" aria-label="Options">
+            <p class="sidebar-utilities__title">Options</p>
+            <a class="utility-link" href="#settings">
+                <img src="./imgs/setting-icon.svg" alt="" aria-hidden="true">
+                <span>Settings</span>
+            </a>
+            <a class="utility-link" href="#admin">
+                <span class="utility-link__placeholder" aria-hidden="true"></span>
+                <!-- replace with local svg asset for admin icon -->
+                <span>Admin</span>
+            </a>
+        </div>
+
+        <div class="sidebar-social" aria-label="Social and utility links">
+            <a class="icon-btn" href="#" aria-label="Open profile link">
+                <img src="./imgs/black-mouse.svg" alt="" aria-hidden="true">
+            </a>
+            <a class="icon-btn" href="#" aria-label="Open design link">
+                <img src="./imgs/pen-tool-nooutline.svg" alt="" aria-hidden="true">
+            </a>
+            <a class="icon-btn" href="#" aria-label="Open favorites link">
+                <img src="./imgs/heart-outline.svg" alt="" aria-hidden="true">
+            </a>
+        </div>
+    </aside>
+
+    <div class="mobile-panel" id="mobile-panel" aria-hidden="true">
+        <div class="mobile-panel__inner">
+            <nav class="mobile-nav" aria-label="Mobile navigation">
+                <a class="mobile-nav__link is-active" href="#home" data-nav-target="home">Home</a>
+                <a class="mobile-nav__link" href="#about" data-nav-target="about">About</a>
+                <a class="mobile-nav__link" href="#work" data-nav-target="work">Work</a>
+                <a class="mobile-nav__link" href="#process" data-nav-target="process">Process</a>
+                <a class="mobile-nav__link" href="#contact" data-nav-target="contact">Contact</a>
+            </nav>
+
+            <div class="mobile-panel__utilities">
+                <a class="utility-link" href="#settings">
+                    <img src="./imgs/setting-icon.svg" alt="" aria-hidden="true">
+                    <span>Settings</span>
+                </a>
+                <a class="utility-link" href="#admin">
+                    <span class="utility-link__placeholder" aria-hidden="true"></span>
+                    <!-- replace with local svg asset for admin icon -->
+                    <span>Admin</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main class="page" id="main-content">
+        <section class="hero section-anchor" id="home" data-gsap-section="hero">
+            <div class="hero__content" data-gsap-group="hero-copy">
+                <p class="eyebrow" data-gsap-child="fade-up">Hello, I am Laila</p>
+                <h1 class="hero__headline" data-gsap-child="fade-up">
+                    Designs that <span class="accent accent--green">speak.</span>
+                    <br>
+                    Experiences that <span class="accent accent--purple">stay.</span>
+                </h1>
+                <p class="hero__lead" data-gsap-child="fade-up">
+                    Multimedia designer crafting sharp, human-first digital work across UI, branding, and visual storytelling.
+                </p>
+                <div class="hero__actions" data-gsap-child="fade-up">
+                    <a class="btn btn--primary" href="#work">
+                        <span>View my work</span>
+                        <img src="./imgs/arrow.svg" alt="" aria-hidden="true">
+                    </a>
+                    <a class="btn btn--ghost" href="#about">About me</a>
+                </div>
+            </div>
+
+            <div class="hero__visual" data-gsap-group="hero-art">
+                <div class="visual-stage" data-gsap-child="fade-up">
+                    <img class="visual-stage__logo" src="./imgs/full-logo-coloured.svg" alt="Laila Seif logo artwork">
+                    <img class="visual-stage__stamp" src="./imgs/bird-icons/main-bird-blue.svg" alt="Branded logo icon">
+                    <img class="visual-stage__outline" src="./imgs/bird-icons/outlined-main-bird-red.svg" alt="Branded outlined icon">
+                    <div class="visual-stage__shape visual-stage__shape--a" aria-hidden="true"></div>
+                    <div class="visual-stage__shape visual-stage__shape--b" aria-hidden="true"></div>
+                    <div class="visual-stage__shape visual-stage__shape--c" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="feature-strip section-anchor" id="work" data-gsap-section="features">
+            <article class="feature-card" data-gsap-item="card">
+                <img src="./imgs/pen-tool-nooutline.svg" alt="" aria-hidden="true">
+                <h2>UI/UX Design</h2>
+                <p>Elegant interfaces that prioritize clarity, flow, and strong user outcomes.</p>
+            </article>
+            <article class="feature-card" data-gsap-item="card">
+                <img src="./imgs/full-bird-green.svg" alt="" aria-hidden="true">
+                <h2>Branding</h2>
+                <p>Distinct visual systems shaped to feel memorable and confidently yours.</p>
+            </article>
+            <article class="feature-card" data-gsap-item="card">
+                <img src="./imgs/setting-icon.svg" alt="" aria-hidden="true">
+                <h2>Web Dev</h2>
+                <p>Responsive and performant front-end execution for modern web experiences.</p>
+            </article>
+            <article class="feature-card" data-gsap-item="card">
+                <img src="./imgs/arrow.svg" alt="" aria-hidden="true">
+                <h2>Visual Storytelling</h2>
+                <p>Narratives translated into crisp compositions with motion-ready structure.</p>
+            </article>
+            <article class="feature-card feature-card--fun" data-gsap-item="card">
+                <p class="feature-card__eyebrow">Fun Fact</p>
+                <h2>My personal logo is a bird.</h2>
+                <p>I own two budgies named Slushie (blue) and Sprite (green).</p>
+                <img src="./imgs/bird-icons/outlined-main-bird-blue.svg" alt="Branded icon">
+            </article>
+        </section>
+
+        <section class="anchor-panel section-anchor" id="about" data-gsap-section="about">
+            <h2>About</h2>
+            <p>Anchor section ready for your deeper about content.</p>
+        </section>
+
+        <section class="anchor-panel section-anchor" id="process" data-gsap-section="process">
+            <h2>Process</h2>
+            <p>Anchor section ready for your process content blocks.</p>
+        </section>
+
+        <section class="anchor-panel section-anchor" id="contact" data-gsap-section="contact">
+            <h2>Contact</h2>
+            <p>Anchor section ready for your contact call to action.</p>
+        </section>
+
+        <section class="anchor-panel anchor-panel--utility" id="settings">
+            <h2>Settings</h2>
+            <p>Utility target section for future controls.</p>
+        </section>
+
+        <section class="anchor-panel anchor-panel--utility" id="admin">
+            <h2>Admin</h2>
+            <p>Utility target section for future admin tools.</p>
+        </section>
+    </main>
+
+    <script src="js/homepage.js"></script>
+</body>
+</html>
